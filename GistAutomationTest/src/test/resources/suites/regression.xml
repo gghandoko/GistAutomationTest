@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="SmokeTestSuite" verbose="1">
+    <listeners>
+        <listener class-name="core.TestListener"/>
+    </listeners>
+    <test name="LoginTests">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="tests.auth.LoginTest"/>
+            <class name="tests.gist.CreateGistTest"/>
+            <class name="tests.gist.UpdateGistTest"/>
+            
+        </classes>
+    </test>
+</suite>
